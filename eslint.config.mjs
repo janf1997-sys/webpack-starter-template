@@ -21,7 +21,12 @@ export default [
       'no-unused-vars': 'warn', // Warnt bei ungenutzten Variablen, blockiert aber nicht sofort
       'no-console': 'off', // Erlaubt console.log während der Entwicklung
       'prefer-const': 'error', // Erzwingt const, wenn eine Variable nicht neu zugewiesen wird
-      eqeqeq: 'error', // Erzwingt === statt ==
+      eqeqeq: 'error',
+      'no-var': 'error',
+      'prefer-template': 'error',
+      'prefer-arrow-callback': 'error',
+      curly: ['error', 'all'],
+      'no-else-return': 'error',
     },
   },
 
